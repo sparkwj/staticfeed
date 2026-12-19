@@ -26,34 +26,64 @@
   },
   "SOURCE_RSS": [
     {
-      "url": "https://google.com",
+      "url": "https://news.google.com/rss/search?q=%22AI%22+OR+%22LLM%22+OR+%22local+LLM%22",
       "label": "Google News",
-      "keyword": "AI & Local LLM"
+      "keyword": "AI OR LLM"
     },
     {
-      "url": "https://hnrss.org",
+      "url": "https://news.google.com/rss/search?q=AI+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "label": "Google News 中文",
+      "keyword": "AI OR 大模型"
+    },
+    {
+      "url": "https://hnrss.org/newest?q=AI+OR+LLM",
       "label": "Hacker News",
-      "keyword": "AI Frontier"
+      "keyword": "AI OR LLM"
     },
     {
-      "url": "https://reddit.com",
+      "url": "https://hnrss.org/newest?q=%22local+LLM%22+OR+ollama+OR+llama.cpp",
+      "label": "Hacker News",
+      "keyword": "local LLM"
+    },
+    {
+      "url": "https://www.reddit.com/search.rss?q=LocalLLaMA+OR+%22local+LLM%22",
       "label": "Reddit",
       "keyword": "LocalLLaMA"
     },
     {
-      "url": "https://google.com",
+      "url": "https://news.google.com/rss/search?q=omarchy+OR+%22asahi+linux%22",
       "label": "Google News",
-      "keyword": "Omarchy & Asahi Linux"
+      "keyword": "omarchy OR asahi linux"
     },
     {
-      "url": "https://hnrss.org",
+      "url": "https://news.google.com/rss/search?q=omarchy+(mac+OR+asahi+OR+%22apple+silicon%22)",
+      "label": "Google News",
+      "keyword": "omarchy mac"
+    },
+    {
+      "url": "https://hnrss.org/newest?q=omarchy",
       "label": "Hacker News",
-      "keyword": "Omarchy & Asahi"
+      "keyword": "omarchy"
     },
     {
-      "url": "https://reddit.com",
+      "url": "https://hnrss.org/newest?q=%22asahi+linux%22",
+      "label": "Hacker News",
+      "keyword": "asahi linux"
+    },
+    {
+      "url": "https://www.reddit.com/search.rss?q=omarchy",
       "label": "Reddit",
-      "keyword": "Omarchy & Asahi"
+      "keyword": "omarchy"
+    },
+    {
+      "url": "https://www.reddit.com/search.rss?q=%22asahi+linux%22",
+      "label": "Reddit",
+      "keyword": "asahi linux"
+    },
+    {
+      "url": "https://www.reddit.com/search.rss?q=omarchy+mac+OR+omarchy-",
+      "label": "Reddit",
+      "keyword": "omarchy- / mac"
     }
   ]
 }
