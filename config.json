@@ -12,40 +12,40 @@
     "read": 3,
     "status": 5,
     "backoff_factor": 2,
-    "status_forcelist": [429, 500, 502, 503, 504],
+    "status_forcelist":,
     "allowed_methods": ["GET"],
     "respect_retry_after_header": true
   },
   "SOURCE_RSS": [
     {
-      "url": "https://news.google.com/rss/search?q=Qwen",
+      "url": "https://google.com",
       "label": "Google News",
-      "keyword": "Qwen"
+      "keyword": "Qwen & Local AI"
     },
     {
-      "url": "https://news.google.com/rss/search?q=gamification&hl=it&gl=IT&ceid=IT:it",
-      "label": "Google News Italia",
-      "keyword": "gamification"
-    },
-    {
-      "url": "https://news.google.com/rss/search?q=gamified",
-      "label": "Google News",
-      "keyword": "gamified"
-    },
-    {
-      "url": "https://news.google.com/rss/search?q=%22gamificata%22+OR+%22gamificato%22&hl=it&gl=IT&ceid=IT:it",
-      "label": "Google News Italia",
-      "keyword": "gamificata OR gamificato"
-    },
-    {
-      "url": "https://www.reddit.com/search.rss?q=gamification",
-      "label": "Reddit",
-      "keyword": "gamification"
-    },
-    {
-      "url": "https://hnrss.org/newest?q=gamification",
+      "url": "https://hnrss.org",
       "label": "Hacker News",
-      "keyword": "gamification"
+      "keyword": "AI & LLM"
+    },
+    {
+      "url": "https://reddit.com",
+      "label": "Reddit",
+      "keyword": "LocalLLaMA"
+    },
+    {
+      "url": "https://google.com",
+      "label": "Google News",
+      "keyword": "Omarchy & Asahi Linux"
+    },
+    {
+      "url": "https://hnrss.org",
+      "label": "Hacker News",
+      "keyword": "Omarchy & Asahi"
+    },
+    {
+      "url": "https://reddit.com",
+      "label": "Reddit",
+      "keyword": "Omarchy & Asahi"
     }
   ]
 }
