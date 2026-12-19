@@ -1,11 +1,11 @@
 {
   "DAYS_LIMIT": 30,
   "REQUEST_TIMEOUT": 20,
-  "TIMEZONE_STR": "Europe/Rome",
-  "URL": "https://jackydangelo.github.io/staticfeed/",
-  "PAGE_TITLE": "Gamification News",
-  "FOOTER_TEXT": "Feed per temi di gamification. Parte del progetto \"Questa è gamification!\" di Giacomo D'angelo.",
-  "USER_AGENT": "Staticfeed/1.0.0 (RSS Aggregator; +https://jackydangelo.github.io/staticfeed/)",
+  "TIMEZONE_STR": "Asia/Shanghai",
+  "URL": "https://simafri.sparkwang.cc",
+  "PAGE_TITLE": "Spark News",
+  "FOOTER_TEXT": "Powered by Simafri VPS",
+  "USER_AGENT": "Staticfeed/1.0.0 (RSS Aggregator; +https://simafri.sparkwang.cc)",
   "RETRY_CONFIG": {
     "total": 5,
     "connect": 3,
@@ -18,9 +18,9 @@
   },
   "SOURCE_RSS": [
     {
-      "url": "https://news.google.com/rss/search?q=gamification",
+      "url": "https://news.google.com/rss/search?q=Qwen",
       "label": "Google News",
-      "keyword": "gamification"
+      "keyword": "Qwen"
     },
     {
       "url": "https://news.google.com/rss/search?q=gamification&hl=it&gl=IT&ceid=IT:it",
