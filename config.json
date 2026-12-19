@@ -4,7 +4,7 @@
   "TIMEZONE_STR": "Asia/Shanghai",
   "URL": "https://simafri.sparkwang.cc",
   "PAGE_TITLE": "Spark News",
-  "FOOTER_TEXT": "Powered by Simafri VPS",
+  "FOOTER_TEXT": "",
   "USER_AGENT": "Staticfeed/1.0.0 (RSS Aggregator; +https://simafri.sparkwang.cc)",
   "RETRY_CONFIG": {
     "total": 5,
